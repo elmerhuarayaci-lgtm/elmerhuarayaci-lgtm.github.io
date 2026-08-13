@@ -1,0 +1,26 @@
+#bienvenida{
+grid-area: bienvenida;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-evenly;
+align-items: center;
+}
+#bienvenida img
+{
+width: 40%;
+}
+#mensaje
+{
+padding:0 20px;
+width: 50%;
+}
+#mensaje p {
+text-align: justify;
+margin-bottom: 30px;
+font-size: 20px;
+}
+.boton{
+    display: inline-block; /* Hace que el botón mida solo lo que mide su texto */
+    padding: 10px 25px;    /* Le da un colchón interno cómodo para que no se salgan las letras */
+    margin-top: 15px;      /* Lo separa un poco del texto de arriba */
+}

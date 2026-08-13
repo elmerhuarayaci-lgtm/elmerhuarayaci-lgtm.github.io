@@ -1,0 +1,219 @@
+#contenedor{
+width: 100%;
+height: auto;
+display: grid;
+grid-template:
+"redes" 50px
+"menu" 70px
+"banner" auto /* Ahora la fila crecerá o encogerá según lo que mida el carrusel */
+"bienvenida" auto
+"ofrecemos" auto
+"accion" auto
+"productos" auto
+"teem" auto
+"pie" auto/1fr;
+}
+#datos{
+grid-area: redes;
+background-color: rgb(22, 22, 22);
+display: flex;
+justify-content: space-between; /* Esto empuja el texto a la izquierda y las redes a la derecha */
+align-items: center;
+padding: 0 40px; /* Le da una separación elegante con los bordes de la pantalla */
+height: 50px;
+}
+#dir{
+width: 60%;
+}
+#dir p{
+color: #ccc;
+font-size: 0.9rem; /* Un tamaño estilizado para que quepa en una sola línea */
+font-family: sans-serif;
+}
+#redes{
+display: flex;
+justify-content: space-evenly;
+width: 150px; /* Mantiene los iconos juntos entre ellos */
+}
+#redes span{
+color: #ffffff;
+font-size: 1.3rem;
+cursor: pointer;
+transition: 0.3s ease;
+}
+#redes span:hover{
+color: #F40009 !important; /* Efecto opcional rojo Coca-Cola al pasar el mouse */
+}
+#cabecera{
+grid-area: menu;
+display: flex;
+justify-content: space-between;
+align-items: center;
+position: relative;
+}
+.logo{
+width: 80px;
+margin-left: 10px;
+}
+#check:checked ~.menu{
+left: 0;
+}
+#check
+{
+display: none
+;
+
+}
+.icon-menu{
+color: deepskyblue;
+font-size: 2rem;
+margin-right: 10px;
+cursor: pointer;
+}
+.icon-menu:hover{
+color: darkblue;
+}
+.menu{width: 100%;
+height: auto;
+display: flex;
+flex-wrap: wrap;
+position: absolute;
+top: 70px;
+left:-100%;
+background-color: rgba(0,0,0, .9);
+transition: 1s ease;
+
+z-index: 12;
+}.menu li
+{
+width: 100%;
+border-bottom:1px solid rgba
+(255, 255, 255, .2);
+list-style: none;
+}
+.menu li
+a
+{
+text-decoration: none;
+display: block;
+line-height: 9.5;
+text-align: center;
+font-size: 1.1rem;
+color: white;
+font-weight: bold;
+letter-spacing: 1px;
+}
+.menu li a.active
+,li a:hover
+{
+
+background-color: deepskyblue;
+color: black;
+}
+#banner{
+grid-area: banner;
+overflow: hidden;
+}
+.slider{
+width: 100%;
+height: 100%;
+display: flex;
+position: relative;
+margin-bottom: 80px;
+}
+.contenido-slider
+{
+width: 100%;
+height: 100%;
+display: flex;
+align-items: center;
+flex-shrink:0;
+}
+.contenido-slider h2
+{
+color: yellow;
+margin-left: 50px;
+font-size: 2rem;
+}
+.contenido-slider p {
+font-size: 14pt;
+margin-left: 50px;
+margin-bottom: 30px;
+color: #ccc;
+}
+.contenido-slider a {
+background-color: dodgerblue;
+text-decoration: none;
+padding: 10px 20px;
+margin-left: 50px;
+border-radius: 10px;
+border: 2px solid white;
+color: white;
+}
+.contenido-slider a:hover{
+background-color: darkblue;
+}
+#caja1
+{
+background-image: url(../img/banner.jpg);
+background-size: cover;
+background-position: center;
+}
+#caja2
+{
+background-image: url(../img/banner2.jpg);
+background-size: cover;
+background-position: center;
+
+}
+#caja3
+{
+background-image: url(../img/banner3.jpg);
+background-size: cover;
+background-position: center;
+}
+#caja1
+{
+background-image: url(../img/banner.jpg);
+background-size: cover;
+background-position: center;
+}
+/* Contenedor que recorta lo que sobresale */
+.carrusel {
+    width: 100%;
+    max-width: 88%; /* Puedes ajustar este ancho al tamaño que quieras en tu web */
+    height: 650px;     /* Ajusta la altura fija de tus imágenes */
+    margin: 0 auto; /* Centra el carrusel y le da espacio abajo */
+    overflow: hidden;  /* Esconde las imágenes que están en fila esperando su turno */
+    border-radius: 11px; /* Bordes suaves opcionales */
+}
+
+/* Fila que contiene todas las imágenes juntas */
+.carrusel-imagenes {
+    display: flex;
+    width: 400%; /* 400% porque pusimos 4 imágenes en total dentro del HTML */
+    height: 100%;
+    animation: cambioDeImagen 12s infinite ease-in-out; /* Controla la animación infinita */
+}
+
+/* Estilo para que cada imagen ocupe exactamente todo el contenedor */
+.carrusel-imagenes img {
+    width: 25%; /* Cada una ocupa un cuarto del espacio total (100% / 4 imágenes) */
+    height: 100%;
+    object-fit: contain; /* Evita que las imágenes se distorsionen o se estiren feo */
+}
+
+/* La línea de tiempo que mueve las fotos automáticamente */
+@keyframes cambioDeImagen {
+    0% { transform: translateX(0); }       /* Muestra la Imagen 1 */
+    20% { transform: translateX(0); }
+    
+    25% { transform: translateX(-25%); }   /* Se mueve a la Imagen 2 */
+    45% { transform: translateX(-25%); }
+    
+    50% { transform: translateX(-50%); }   /* Se mueve a la Imagen 3 */
+    75% { transform: translateX(-50%); }
+    
+    80% { transform: translateX(-75%); }   /* Se mueve a la Imagen 1 (copia) */
+    100% { transform: translateX(-75%); }
+}

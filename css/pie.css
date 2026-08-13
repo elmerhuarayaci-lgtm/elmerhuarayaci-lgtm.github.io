@@ -1,0 +1,42 @@
+#pie {
+    grid-area: pie;
+    display: flex;
+    flex-wrap: nowrap;          /* 👈 Evita que los elementos se amontonen abajo */
+    justify-content: flex-start; /* 👈 Los alinea ordenadamente al inicio */
+    align-items: center;        /* 👈 Centra el logo y los textos verticalmente */
+    padding: 30px 50px;         /* Da un buen colchón interno */
+    background-color: rgb(23, 22, 22);
+}
+
+#pie img {
+    height: 120px;              /* 👈 Reduce el tamaño del logo para que no sea gigante */
+    width: auto;                /* Mantiene la proporción redonda perfecta */
+    margin-right: 40px;         /* Separa el logo de la lista */
+}
+
+#menuu2 h3 {
+    color: yellow;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+#menuu2 li {
+    list-style: none;
+}
+
+#menuu2 a {
+    display: block;
+    line-height: 1.8;
+    text-decoration: none;
+    color: white;
+}
+
+#copy {
+    margin-left: auto;          /* 👈 ¡Magia! Empuja los derechos de autor hacia la derecha */
+}
+
+#copy p {
+    color: white;
+    font-size: 14px;
+    margin: 0;
+}

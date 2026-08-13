@@ -1,0 +1,92 @@
+#servicios
+{
+grid-area: ofrecemos;
+display: flex;
+flex-direction: row;            /* Pone los bloques en fila horizontal */
+justify-content: space-between; /* Distribuye las 3 cajas a los lados equitativamente */
+align-items: flex-start;        /* Las alinea limpiamente desde arriba */
+width: 100%;
+max-width: 90%;              /* Evita que se estiren de más en pantallas gigantes */
+margin: 0 auto;                 /* Centra toda la sección en la pantalla */
+}
+#servicios h2 {
+text-align: center;
+font-size: 3.5rem;
+font-family: poppins;
+margin-bottom: 50px;
+color: #F40009; /* OPCIONAL: El rojo oficial de Coca-Cola */
+}
+.caja {
+width: 34%;
+height: auto;
+margin-bottom: 80px;
+padding: 14px;
+display: block;
+flex-wrap:wrap;
+justify-content: center;
+align-content: space-evenly;
+position: relative;
+cursor: pointer;
+}
+.caja span {
+font-size: 5rem;
+color: darkgray;
+transition: 2s ease;
+}
+.caja h3 {
+width: 100%;
+text-align: left;
+font-size: 1.3rem; /* Agregamos este tamaño para los títulos de cada servicio */
+font-family: 'Poppins', sans-serif;
+margin-bottom: 18px;
+}
+.caja p {
+text-align: justify;
+font-size: 13px; /* Subimos un poco el tamaño del párrafo para mejorar la lectura */
+line-height: 1.5;   /* Agrega espacio entre líneas para que no se vea amontonado */
+}
+.caja:hover span {
+color: black;
+}
+.caja:before {
+content: '';
+position: absolute;
+bottom:0
+;
+left:0
+;
+width:0;
+height:0;
+border-bottom:3px solid transparent;
+border-left: 3px solid transparent;
+box-sizing: border-box;
+transition: all .8s ease;
+}
+.caja:hover:before{
+width: 100%;
+height: 100%;
+border-color: dodgerblue;
+}
+.caja:after{
+content: '';
+position: absolute;
+top: 0;
+right: 0;
+width: 0;
+height: 0;
+box-sizing: border-box;
+border-top: 3px solid transparent;
+border-right: 3px solid transparent;
+transition: 1s ease;
+}
+.caja:hover:after{
+width: 100%;
+height: 100%;
+border-color: orange;
+}
+.caja p {
+    text-align: center;
+    font-size: 1.6rem;
+    line-height: 1.8;
+    font-family: 'Poppins', sans-serif;
+}
